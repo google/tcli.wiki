@@ -1,5 +1,3 @@
-# TCLI Power Users Guide
-
 TCLI can be run in either *batch* or *interactive* modes.
 
 ## Batch Mode
