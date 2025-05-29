@@ -26,7 +26,7 @@ i.e. *^device_(a|b)* which would match both **device_a** and **device_b**.
 
 ### Output in Structured Format
 
-Output Display engines post process data. The dispaly formats of **csv**,
+Output Display engines post process data. The display formats of **csv**,
 **tbl** and **nvp** are supported (covered below). Commands that cannot be
 handled by the display engine are returned in **raw** format (unformatted).
 
@@ -302,18 +302,18 @@ clearer for humans to read.
 
 Display name value pairs. One per row, suitable for row based parsing. If
 multiple targets then the target name is embedded in the name field. Producing a
-lined based format suitable for grep or parsing with scripts.
+line based format suitable for grep or parsing with scripts.
 
 ```
 # LABEL Value
 device_a.ColAa hello
 device_a.ColAb world
 device_b.ColAa HELLO
-device_b.ColAb WORL
+device_b.ColAb WORLD
 ```
 
 The filter engine is the
-[CLI Table](https://github.com/google/textfsm/wiki/Cli- Table) textual output
+[CLI Table](https://github.com/google/textfsm/wiki/Cli-Table) textual output
 parser. **TCLI** extends the functionality to support suppressing unwanted data
 for more concise display. Values in the TextFSM template can be suppressed in
 the default response by adding the label **Verbose** to the **Value**
@@ -536,7 +536,7 @@ the targets.
 To avoid problems with '||' appearing in command data, quote the string
 containing the '||'. The parser will also stop splitting output for client pipes
 on encountering the first '|', so if '||' needs to appear in the command data
-unquoted then add a superfulous '|' to the right hand side.
+unquoted then add a superfluous '|' to the right hand side.
 
 So the following commands are OK:
 
